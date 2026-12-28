@@ -1,6 +1,6 @@
-# iptvOS website
+# Antenno website
 
-Website, privacy policy and support pages for iptvOS, a player for your own IPTV playlists on Apple TV, iPhone and iPad.
+Website, privacy policy and support pages for Antenno, a player for your own IPTV playlists on Apple TV, iPhone and iPad.
 
 Live at <https://sanid.github.io/iptvos-site/>, in English and [German](https://sanid.github.io/iptvos-site/de/).
 
